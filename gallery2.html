@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img class="nav-logo" src="Images/clglogow.jpg" alt="" height="80px">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link text-white" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="domains.html">Domains</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="registration.html">Registration</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contacts.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="gallery-hero">
+        <div class="line text-center">
+            A glimpse into the energy of innovation, inspiration, and <br>
+            collaboration at V-EDC's unforgettable events.
+        </div>
+    </div>
+
+    <!-- Gallery -->
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image2.jpg" alt=""></div>
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image3.jpg" alt=""></div>
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image4.jpg" alt=""></div>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image5.jpg" alt=""></div>
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image6.jpeg" alt=""></div>
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image7.png" alt=""></div>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image8.png" alt=""></div>
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image9.jpg" alt=""></div>
+            <div class="col-md-4"><img class="img1 img-fluid" src="image gallery/edc image10.jpg" alt=""></div>
+        </div>
+    </div>
+
+    <!-- Bootstrap & jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom jQuery Script -->
+    <script>
+        $(document).ready(function() {
+            $(".img1").click(function() {
+                $(this).toggleClass("zoomed");
+            });
+        });
+    </script>
+</body>
+</html>

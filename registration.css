@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-image: url(Images/bgimgs1.jpg);
+    background-size: 100% 185%;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color:dimgray; */
+    /* background-color: rgb(21, 25, 50); */
+    padding-right: 70px;
+    padding-left: 40px;
+}
+.nav-logo{
+    padding-bottom:10px;
+    padding-top:10px;
+}
+.img{
+    /* background-color:#151d22; */
+    padding-right: 200px;
+    padding-left: 200px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    
+}
+.items a{
+    color: aliceblue;
+    font-family: 'Times New Roman', Times, serif ;
+    font-size: 1.5rem;
+    font-weight:500;}
+.items a{
+    padding-right:10px;
+    padding-left:10px;
+    padding-top:10px;
+    padding-bottom:10px ;
+}
+.items a:hover{
+    background-color: aliceblue;
+    color:rgb(21, 25, 50);
+    border-radius: 10px;
+}
+
+/* .form{
+    color: azure;
+    margin: 40px;
+    padding: 50px;
+    display: flex;
+    gap: 30px;
+    font-size: larger;
+    
+} */
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.rform{
+    width: 60%;
+    color: azure;
+    display: flex;
+    padding: 30px;
+    font-size: 19px;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid bisque;
+    font-weight: 600;
+    font-family:'Times New Roman', Times, serif ;
+
+}
+.form-heading{   
+    background-color:bisque;
+    padding: 8px;
+    color:black;
+    margin-bottom: 50px; 
+    border-radius: 20px;
+
+}
+.form-items-name{
+    display: flex;
+    gap: 20px;
+}
+
+.submit{
+    font-size: 25px;
+    padding: 5px;
+    background-color:azure ;
+    border-radius: 10px;
+}
+.reset{
+    font-size: 25px;
+    padding: 5px;
+    background-color: azure;
+    border-radius: 10px;
+}
+.submit:hover{
+    background-color: rgb(63, 243, 240);
+    color: black;
+}
+.reset:hover{
+    background-color: rgb(63, 243, 240);
+    color: black;
+}

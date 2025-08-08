@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="registration.css">
+    <script>
+        function validate() {
+            let name = document.getElementById("name").value.trim();
+            let mname = document.getElementById("mname").value.trim();
+            let lname = document.getElementById("lname").value.trim();
+            let email = document.getElementById("mail").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+            let gender = document.querySelector('input[name="gender"]:checked');
+            let branch = document.getElementById("branch").value.trim();
+            let division = document.getElementById("div").value.trim();
+            let roll = document.getElementById("roll").value.trim();
+            let address = document.getElementById("address").value.trim();
+            let domain = document.getElementById("domains").value;
+            let adhaar = document.getElementById("Adhaar").value;
+            let pan = document.getElementById("pan").value;
+            let ques = document.getElementById("ques").value.trim();
+
+            let nameRegex = /^[A-Za-z]+$/;
+            let emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            let phoneRegex = /^[0-9]{10}$/;
+
+            if (!name.match(nameRegex)) {
+                alert("First Name should contain only letters.");
+                return false;
+            }
+            if (!mname.match(nameRegex)) {
+                alert("Middle Name should contain only letters.");
+                return false;
+            }
+            if (!lname.match(nameRegex)) {
+                alert("Last Name should contain only letters.");
+                return false;
+            }
+            if (!email.match(emailRegex)) {
+                alert("Enter a valid email address.");
+                return false;
+            }
+            if (!phone.match(phoneRegex)) {
+                alert("Mobile number should be exactly 10 digits.");
+                return false;
+            }
+            if (!gender) {
+                alert("Please select your gender.");
+                return false;
+            }
+            if (branch === "") {
+                alert("Branch cannot be empty.");
+                return false;
+            }
+            if (division === "") {
+                alert("Division cannot be empty.");
+                return false;
+            }
+            if (roll === "" || roll <= 0) {
+                alert("Enter a valid Roll Number.");
+                return false;
+            }
+            if (address === "") {
+                alert("Address cannot be empty.");
+                return false;
+            }
+            if (domain === "") {
+                alert("Please select a domain.");
+                return false;
+            }
+            if (adhaar === "") {
+                alert("Please upload your Aadhaar Card.");
+                return false;
+            }
+            if (pan === "") {
+                alert("Please upload your PAN Card.");
+                return false;
+            }
+            if (ques.length < 10) {
+                alert("Please provide a detailed answer (at least 10 characters).");
+                return false;
+            }
+
+            alert("Registration successful!");
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="items"><img class="nav-logo" src="Images/clglogow.jpg" alt="" height="120px"></div>
+        <div class="items"></div>
+        <div class="items"><a class="home" href="home.html">Home</a></div>
+        <div class="items"><a href="domains.html">Domains</a></div>
+        <div class="items"><a href="registration.html">Registration</a></div>
+        <div class="items"><a href="about.html">About</a></div>
+        <div class="items"><a href="gallery.html">Gallery</a></div>
+        <div class="items" id="Contact"><a href="contacts.html">Contact</a></div>
+    </nav>
+
+    <form class="form" name="myform" onsubmit="return validate()">
+        <div class="rform">
+            <h1 class="form-heading">Registration Form</h1>
+
+            <div class="form-items-name">
+                <label for="name">First Name:</label>
+                <input type="text" id="name" name="fname">
+
+                <label for="mname">Middle Name:</label>
+                <input type="text" id="mname" name="mname">
+
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname">
+            </div>
+
+            <div class="form-items">
+                <label for="mail">E-Mail:</label>
+                <input type="text" id="mail" name="email">
+            </div>
+
+            <div class="form-items">
+                <label for="phone">Mobile Number:</label>
+                <input type="tel" id="phone" name="mnumber">
+            </div>
+
+            <div class="form-items">
+                Gender:
+                <label for="male">MALE</label>
+                <input type="radio" id="male" name="gender">
+                <label for="female">FEMALE</label>
+                <input type="radio" id="female" name="gender">
+            </div>
+
+            <div class="form-items">
+                <label for="branch">Branch:</label>
+                <input type="text" id="branch" name="branch">
+            </div>
+
+            <div class="form-items">
+                <label for="div">Division:</label>
+                <input type="text" id="div" name="division">
+            </div>
+
+            <div class="form-items">
+                <label for="roll">Roll Number:</label>
+                <input type="number" id="roll" name="roll">
+            </div>
+
+            <div class="form-items">
+                <label for="address">Address:</label>
+                <input type="text" id="address" name="address">
+            </div>
+
+            <div class="form-items">
+                <label for="domains">Choose Domain:</label>
+                <select name="domains" id="domains">
+                    <option value="" disabled selected>--Select Domain--</option>
+                    <option value="1">Aesthetics</option>
+                    <option value="2">Content</option>
+                    <option value="3">Database</option>
+                    <option value="4">Editorial</option>
+                    <option value="5">Event Execution</option>
+                    <option value="6">Marketing and Outreach</option>
+                    <option value="7">Multimedia and Design</option>
+                    <option value="8">Operations & Venue</option>
+                    <option value="9">Public Relations</option>
+                    <option value="10">Social Media</option>
+                    <option value="12">Startup Connect</option>
+                    <option value="11">Sponsorship</option>
+                    <option value="13">Website & Broadcasting</option>
+                </select>
+            </div>
+
+            <div class="form-items">
+                <label for="Adhaar">Upload Aadhaar Card:</label>
+                <input type="file" id="Adhaar" name="adhaar">
+            </div>
+
+            <div class="form-items">
+                <label for="pan">Upload PAN Card:</label>
+                <input type="file" id="pan" name="pan">
+            </div>
+
+            <div class="form-items">
+                <label for="ques">Why do you want to join V-EDC:</label>
+                <textarea name="ques" id="ques" cols="40" rows="5"></textarea>
+            </div>
+
+            <input class="submit" type="submit" value="Submit">
+            <input class="reset" type="reset" value="Reset">
+        </div>
+    </form>
+</body>
+</html>
